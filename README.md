@@ -1,6 +1,6 @@
 # Regime-Adaptive Trading System: Bollinger+RSI on NQ & GC Futures
 
-**Mémoire de fin d'études — Sorbonne Data Analytics, Université Paris 1 Panthéon-Sorbonne**
+**Mémoire de fin d'études — SDA, Université Paris 1 Panthéon-Sorbonne**
 **Étudiante : Jiwon Yi | 2025-2026**
 
 ---
